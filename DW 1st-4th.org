@@ -182,7 +182,12 @@ plot: https://breezewiki.com/tardis/wiki/The_Hollow_Crown_(audio_story)#Plot
 SCHEDULED: <2023-09-30 Sat>
 
 **** The First Doctor Unbound
-***** 1. Knights of the Round TARDIS :P2025_09:
+***** [#D] 1. Knights of the Round TARDIS :P2025_09:
+:PROPERTIES:
+:tardis.guide: 3.57
+:thetimescales: 6.5
+:END:
+
 ***** 2. Return to Marinus :P2026_01:
 **** CC
 ***** HALF [#B] CC3.7 - The Transit of Venus :plot_yes_dwg:DW2022_09_doctor:
@@ -484,6 +489,7 @@ https://tardis.wiki/wiki/The_First_Doctor:_Volume_Three
 
 /Short Trips: Companions/ #13
 
+**** TBR 14X26 The Underwater Prison :P2026_12:
 *** BBC
 **** [#E] Men of War :Steven:Sara_Kingdom:WW1:P2018:1CD:
 *** TV Episodes audio soundtracks
@@ -511,6 +517,7 @@ https://www.bilibili.com/read/cv16029955
 **** Food for Thought (DWM218-220) :Ben:Polly:
 **** Operation Proteus (DWM231-233) :Susan:
 **** Are You Listening? (DWMS1994) :Vicki:Steven:
+**** The Daleks' Master Plan Interlude (DWM632-633) :P2026:
 * 2nd Doctor :2nd_Dr:
 ** tv :📺:
 *** Season 4 :1967:
@@ -945,13 +952,18 @@ SCHEDULED: <2024-12-21 Sat>
 
 ***** [#B] 23.3 The Shroud
 **** 📂2024. Conspiracy of Raven :Jamie:Raven:P2024_07:
-***** [#E] 24.1 Kippers
+***** [#D] 24.1 Kippers
+:PROPERTIES:
+:thetimescales: 7.0
+:tardis.guide: 3.40
+:END:
+
 ***** [#E] 24.2 Catastrophe Theory :Zoe:
 ***** [#E] 24.3 The Vanishing Point :Zoe:
 **** 📂2025. The Potential Daleks :P2025_12:Jamie:Zoe:Raven:
-***** 25.1 Humpty Dumpty
-***** 25.2 Secret of the Daleks
-***** 25.3 War of the Morai
+***** [#F] 25.1 Humpty Dumpty
+***** [#F] 25.2 Secret of the Daleks
+***** [#F] 25.3 War of the Morai
 **** 📂2026. The Haunted Windmill :P2026_08:
 ***** 1. The Haunted Windmill :Jamie:Zoe:Raven:
 ***** 2. The Crystal Ship :Raven:Krotons:
@@ -1289,6 +1301,7 @@ SCHEDULED: <2025-07-12 Sat>
 :rating:   7.0
 :END:
 
+**** 3DA new
 ***** 📂2023A. The Return of Jo Jones :Jo:P2023_02:1CD:P2023_02:
 ****** NEXT [#D] 23A.1 Supernature
 :PROPERTIES:
@@ -1307,10 +1320,13 @@ SCHEDULED: <2025-07-12 Sat>
 
 ***** [#A] 2024B. The Quintessence :Jo:3CD:P2024_10:
 :PROPERTIES:
-:thetimescales: 8.4
-:tardis.guide: 4.50
+:thetimescales: 8.5
+:tardis.guide: 4.41
 :END:
 
+***** 📂2026B
+****** 26B.1 The Beasts of Sakhalin Island :2CD:
+****** 26B.2 The Planet Killers :1CD:
 **** misc
 ***** DONE [#A] The Sacrifice of Jo Grant (The Legacy of Time #3) :Jo:P2019:
 CLOSED: [2020-08-07 Fri 18:25]
@@ -1392,6 +1408,7 @@ SCHEDULED: <2023-01-17 Tue 08:51>
 :rating:   7.9
 :END:
 
+**** 3DA new
 ***** HALF [#A] 2022A. The Annihilators :P2022_02:2nd_Dr:Jamie:3CD:DW2024_01_doctor:
 SCHEDULED: <2024-01-13 Sat>
 
@@ -1482,6 +1499,7 @@ SCHEDULED: <2023-09-21 Thu>
 :rating:   8.1
 :END:
 
+**** 3DA new
 ***** CANCEL [#E] 2022B. Kaleidoscope :Harry:Brigadier:P2022_10:3CD:
 ***** [#D] 2024A. Revolution in Space :P2024_02:3CD:plot_yes:
 :PROPERTIES:
@@ -1931,7 +1949,11 @@ TARDIS 降落在一个满是岩石且火山活跃的星球上，船员们很快�
 ***** 14.3 The Remains of Kaerula :P2025_06:
 ***** 14.4 The Ruins of Kaerula :P2025_06:
 ***** 14.5 Cry of the Banshee :P2025_06:
-***** READY 14.6 Conspiracy of Silence :Silents:P2025_09:bilibili:
+***** READY [#C] 14.6 Conspiracy of Silence :Silents:P2025_09:bilibili:
+:PROPERTIES:
+:thetimescales: 8.0
+:tardis.guide: 3.72
+:END:
 
 【【神秘博士广播剧熟肉】四任博士冒险 1406 Conspiracy of Silence 寂静阴谋-哔哩哔哩】 https://b23.tv/BV1t99DBoE8B
 
@@ -1942,7 +1964,12 @@ TARDIS 降落在一个满是岩石且火山活跃的星球上，船员们很快�
 带有#的句子翻译存在问题
 有错误欢迎各位指正
 
-***** 14.7 The Last Queen of the Nile :P2025_09:
+***** [#A] 14.7 The Last Queen of the Nile :P2025_09:
+:PROPERTIES:
+:thetimescales: 8.7
+:tardis.guide: 4.46
+:END:
+
 **** 📂BF PHP
 
 Philip Hinchcliffe Presents

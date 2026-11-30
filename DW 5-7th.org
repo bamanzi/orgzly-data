@@ -1565,11 +1565,29 @@ up英语水平很一般，这几天7th上头了试着翻的，打轴不熟练观
 
 **** [#B] ST6.X - Forever Fallen :Ace:plot_yes:
 **** [#E] ST13.5 Emerald Isle :Ace:P2025_04:
-**** LS9.2 Alixion :P2025_09:2CD:
+**** [#D] LS9.2 Alixion :P2025_09:2CD:
+:PROPERTIES:
+:thetimescales: 7.3
+:tadis.guide: 3.41
+:END:
+
 **** 📂7DA2025B. Wicked! :P2025_10:
-***** 1. Backwards and in Heels
-***** 2. The Price of Snow
-***** 3. The Ingenious Gentlemen
+***** [#D] 1. Backwards and in Heels
+:PROPERTIES:
+:tardis.guide: 3.54
+:thetimescales: 6.8
+:END:
+***** [#E] 2. The Price of Snow
+:PROPERTIES:
+:tardis.guide: 3.42
+:thetimescales: 6.3
+:END:
+***** [#C] 3. The Ingenious Gentlemen
+:PROPERTIES:
+:tardis.guide: 3.57
+:thetimescales: 6.6
+:END:
+
 *** MR with Ace & Hex :Ace:Max:scripted:2CD:
 ***** DONE [#B] 58. The Harvest :P2004:Ace:Hex:Cybermen:plot_yes:D2021_06:bilibili:
 CLOSED: [2021-06-24 Thu 12:31]

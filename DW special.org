@@ -61,7 +61,7 @@ https://b23.tv/BV19Y411t7fV
 :rating:   8.7
 :END:
 
-** Destiny of the Doctor :P2013:plot_yes:
+** 📂Destiny of the Doctor :P2013:plot_yes:
 *** READY [#D] 1. Hunters of Earth :1st_Dr:Susan:bilibili:
 
 【【神秘博士有声书】Destiny of The Doctor-Hunters of Earth 地球猎手-哔哩哔哩】 
@@ -103,7 +103,7 @@ https://b23.tv/BV1Yf421z7Q3
 *** [#C] 9. Night of the Whisper :9th_Dr:Rose:Jack:
 *** [#D] 10. Death's Deal :10th_Dr:Donna:
 *** [#D] 11. The Time Machine :11th_Dr:Alice:
-** Classic Doctors, New Monsters :CDNM:
+** 📂Classic Doctors, New Monsters :CDNM:
 *** 📂CDNM vol.1 :P2016:scripted:
 **** DONE [#B] 1.1 Fallen Angels :5th_Dr:
 **** DONE [#B] 1.2 Judoon in Chains :6th_Dr:Judoon:
@@ -157,7 +157,7 @@ https://b23.tv/BV1CA411Q7Yk
 :thetimesclaes: 6.7
 :END:
 
-** The Legacy of Time :P2019:
+** 📂The Legacy of Time :P2019:
 *** HALF [#B] Lies in Ruins :8th_Dr:River:Benny:
 *** CANCEL [#E] The Split Infinitive :7th_Dr:Ace:ICMG:
 *** DONE [#A] The Sacrifice of Jo Grant :3rd_Dr:Jo:UNIT_new:Brigadier:
@@ -166,7 +166,7 @@ https://b23.tv/BV1CA411Q7Yk
 *** [#B] Collision Course :4th_Dr:
 *** The Kraken of Hagwell :1st_Dr:P2026_02:
 *** The Heartless Sea :2nd_Dr:Harry:Naomi:P2026_02:
-** Time Lord Victorious
+** 📂Time Lord Victorious
 
 https://disk.yandex.ru/d/n_i2CRgIJW0xOw
 
@@ -195,7 +195,7 @@ https://www.bigfinish.com/releases/v/doctor-who-time-lord-victorious-echoes-of-e
 
 【【熟肉】神秘博士广播剧 Time Load Victorious 04 | 《Genetics of the Daleks》戴立克的基因-哔哩哔哩】 https://b23.tv/BV1B5Ho61EfC
 
-** Peladon :P2022_01:plot_yes:
+** 📂Peladon :P2022_01:plot_yes:
 *** 3QTR [#B] 1. The Ordeal of Peladon :King_Peladon:Alpha_Centauri:14th_Dr:DW2024_Q3c_spinoffs:
 CLOSED: [2024-11-01 Fri 08:38] SCHEDULED: <2024-09-08 Sun>
 
@@ -409,14 +409,19 @@ https://tardis.wiki/wiki/In_Name_Only_(audio_story)#Plot
 
 *** The War Master ↗ :Master_War:Unbound_Dr:War_Dr:Benny:Captain_John:P2024_09:
 *** Missy ↗ :P2025_06:7th_Dr:
-*** Master! ↗ :P2025_09:
+*** [#D] Master! ↗ :P2025_09:
 *** The Meddling Monks :P2026_06:
 
 【【神秘博士广播剧熟肉】Dark Gallifrey 501 The Meddling Monks Part 1-哔哩哔哩】 https://b23.tv/BV1ym5f6LEMd
 
 *** The Decayed Master ↗ :P2026_09:
 ** 📂Halloween: Sea Smoke and Other Stories :P2025_10:
-*** 1.1 Sea Smoke :1st_Dr:Dodo:
+*** [#D] 1.1 Sea Smoke :1st_Dr:Dodo:
+:PROPERTIES:
+:tardis.guide: 3.61
+:thetimescales: 6.0
+:END:
+
 *** 3QTR [#A] 1.2 Party Favours :UNIT_new:Weeping_Angels:dw2026_q4a_spinoffs:
 CLOSED: <2026-10-27 Tue 08:20> SCHEDULED: <2026-11-01 Sun>
 :PROPERTIES:
@@ -424,13 +429,43 @@ CLOSED: <2026-10-27 Tue 08:20> SCHEDULED: <2026-11-01 Sun>
 :tardis.guide: 4.34
 :END:
 
-*** 1.3 Bramble King :8th_Dr:Audacity:
-*** 1.4 Merlin's Trap :12th_Dr:
+*** [#D] 1.3 Bramble King :8th_Dr:Audacity:
+:PROPERTIES:
+:tardis.guide: 3.44
+:thetimescales: 7.0
+:END:
+
+*** [#E] 1.4 Merlin's Trap :12th_Dr:
+:PROPERTIES:
+:tardis.guide: 3.19
+:thetimescales: 5.0
+:END:
+
 ** 📂Christmas: It's a Wonderful War and Other Stories :P2025_12:
-*** 1. Unholy Night :Missy:
-*** 2. Legacy of Blood :6th_Dr:Leela:Ellie:
-*** 3. Presents of Mind :Sarah:Harry:
-*** 4. It's a Wonderful War :8th_Dr:Daleks:
+*** [#C] 1. Unholy Night :Missy:
+:PROPERTIES:
+:thetimescales: 7.4
+:tardis.guide: 3.93
+:END:
+
+*** [#C] 2. Legacy of Blood :6th_Dr:Leela:Ellie:
+:PROPERTIES:
+:thetimescales: 7.8
+:tardis.guide: 4.01
+:END:
+
+*** [#E] 3. Presents of Mind :Sarah:Harry:
+:PROPERTIES:
+:thetimescales: 6.8
+:tardis.guide: 3.30
+:END:
+
+*** [#D] 4. It's a Wonderful War :8th_Dr:Daleks:
+:PROPERTIES:
+:thetimescales: 6.9
+:tardis.guide: 3.86
+:END:
+
 ** 📂Rutans vs Sontarans :P2026:Sontarans:
 *** 2.1 Betrayal at the House of Sontar :Fugitive_Dr:P2026_04:
 *** 2.2 Rendition :2nd_Dr:8th_Dr:Jamie:Zoe:P2026_05:
@@ -441,7 +476,11 @@ CLOSED: <2026-10-27 Tue 08:20> SCHEDULED: <2026-11-01 Sun>
 *** 2.2 The Song of the Reed Man :3rd_Dr:Jo:
 *** 2.3 Office Space :UNIT:
 *** 2.4 Overworked :5th_Dr:Nyssa:
-
+** 📂Christmas: Out of the Dark and Other Stories :P2026_12:
+*** Merry Christmas, Mr Chimbly :Nyssa:Tegan:
+*** From the Realms of Glory :River:
+*** Out of the Dark :7th_Dr:Ace:Cybermen:
+*** And Tiny Tim, Who Did Not Die :11th_Dr:Benny:
 * other doctors
 ** Dr. Who
 *** movies
@@ -477,58 +516,65 @@ https://www.bilibili.com/video/BV1QT41147a8
 *** [#B] DWUN8 - Masters of War :Davros:
 *** 📂BSNA vol.3-7
 ** The Curator
-** Fugitive Doctor
+** Fugitive Doctor :Fugitive_Dr:
 *** audio :🎧:
 **** 📂vol.1 Most Wanted :P2025_01:
-***** READY [#D] 1.1 Fast Times :bilibili:
-      :PROPERTIES:
-      :thetimescales: 7.2
-      :tardis.guide: 3.55
-      :END:
+***** READY [#D] 1.1 Fast Times :plot_yes:bilibili:dw2026_q4b_doctor:
+SCHEDULED: <2026-12-05 Sat>
+:PROPERTIES:
+:thetimescales: 7.2
+:tardis.guide: 3.55
+:END:
 
  【【神秘博士广播剧熟肉】Most Wanted 101 Fast Times 疾速时刻-哔哩哔哩】 https://b23.tv/BV1UXFieVEr9
 
+https://tardis.wiki/wiki/Fast_Times_(audio_story)#Plot
+
 ***** READY [#C] 1.2 The Legend of Baba Yaga :bilibili:
-      :PROPERTIES:
-      :thetimescales: 7.1
-      :tardis.guide: 4.02
-      :END:
+:PROPERTIES:
+:thetimescales: 7.1
+:tardis.guide: 4.02
+:END:
 
  【【神秘博士广播剧熟肉】Most Wanted 102 The Legend of Baba Yaga 芭芭·雅加的传说-哔哩哔哩】https://b23.tv/BV1VLNaeDEBz
 
 ***** READY [#E] 1.3 The Dimension of Lost Things :bilibili:
-      :PROPERTIES:
-      :thetimescales: 5.8
-      :tardis.guide: 3.62
-      :END:
+:PROPERTIES:
+:thetimescales: 5.8
+:tardis.guide: 3.62
+:END:
 
  【【神秘博士广播剧熟肉】Most Wanted 103 The Dimension of Lost Things 失落之物的维度-哔哩哔哩】 https://b23.tv/BV16UAYeFEy8
 
 **** 📂vol.2 Dead or Alive :P2025_07:
 ***** [#C] 2.1 Flying Solo
-      :PROPERTIES:
-      :tardis.guide: 3.82
-      :END:
+:PROPERTIES:
+:tardis.guide: 3.82
+:END:
 
 ***** [#E] 2.2 The Junkyard Loop
-      :PROPERTIES:
-      :tardis.guide: 3.39
-      :END:
+:PROPERTIES:
+:tardis.guide: 3.39
+:END:
 
 ***** [#B] 2.3 Hereafter
-      :PROPERTIES:
-      :tardis.guide: 4.09
-      :END:
+:PROPERTIES:
+:tardis.guide: 4.09
+:END:
 
 **** RvsS2.1 Betrayal at the House of Sontar :Fugitive_Dr:P2026_04:
 **** BBC37. The Deadliest Weapon :Fugitive_Dr:Cybermen:P2026_07:
+**** 📂vol.3 Running Wild :P2026_11:
+***** 3.1 Tholos
+***** 3.2 Scripture
+***** 3.3 Genesis of the Doctor
 *** comics
 **** FCBD 2022 :Titan_Comics:P2022:
 **** Origins (#1-4) :Titan_Comics:
 ** Doctor Who Unbound :P2003:
 *** [#C] 1. Auld Mortality
 *** DONE [#B] DWUN2: Sympathy from the Devil :Master_unbound:
-    CLOSED: [2021-06-17 Thu 23:09]
+CLOSED: [2021-06-17 Thu 23:09]
 
 【【神秘博士广播剧熟肉】Unbound: Sympathy for the Devil 怜悯恶魔-哔哩哔哩】 
 https://www.bilibili.com/video/BV1QT41147a8
@@ -703,6 +749,7 @@ CLOSED: [2021-11-01 Mon 22:54] SCHEDULED: <2021-11-01 Mon>
 :rating:   7.6
 :END:
 
+**** [#E] Presents of Mind ↗ :Sarah:Harry:P2025_12:
 *** Beyond the Doctor (BBC)
 **** [#E] 1. The Kairos Ring :P2021:Romana_2:
 **** [#D] 2. Bessie Come Home :P2021:
@@ -710,7 +757,6 @@ CLOSED: [2021-11-01 Mon 22:54] SCHEDULED: <2021-11-01 Mon>
 **** [#D] 4. Sleeper Agents :P2022:Ben:Polly:
 **** [#C] 5. The Penumbra Affair :P2022:Wibbsey:Polly:Yates:
 **** TBR 6. Harry Sullivan's War
-*** Presents of Mind :Sarah:Harry:P2025_12:
 ** novels
 *** [#A] Who Killed Kennedy (4.1) :novel:
 *** DONE [#B] 敌人的脸孔 The Face of the Enemy (PDA top #5) †3. 83 :📔:UNIT:Master_nemesis:
@@ -895,7 +941,7 @@ https://tardis.wiki/wiki/The_Master_(The_TV_Movie)
 
 【【神秘博士广播剧】MASTER! 303 Hellbound 地狱之旅-哔哩哔哩】 https://b23.tv/BV1pVDmYTEn9
 
-*** READY Dark Gallifrey: Master!  :P2025_09:bilibili:
+*** READY [#D] Dark Gallifrey: Master!  :P2025_09:bilibili:
 
 【【神秘博士广播剧】Dark Gallifrey 501 Master！Part1-哔哩哔哩】 https://b23.tv/BV1X2jV6KEm6
 
@@ -989,10 +1035,10 @@ Amy的TARDIS领航员在她的过去与未来岁月中都曾出现过，但她�
 三月八更新三月八特辑，正好（）
 
 **** READY [#C] Dark Gallifrey - Missy :P2025_05:7th_Dr:3CD:bilibili:
-     :PROPERTIES:
-     :tardis.guide: 4.05/3.94/4.03
-     :thetimescales: 5.8/7.5/6.0
-     :END:
+:PROPERTIES:
+:tardis.guide: 4.05/3.94/4.03
+:thetimescales: 5.8/7.5/6.0
+:END:
 
 【【神秘博士广播剧】Dark Gallifrey 401 Missy Part1-哔哩哔哩】 https://b23.tv/BV1zf82zWEGG
 
@@ -1044,19 +1090,34 @@ I am the Master #3
 *** 📂Call Me Master :🎧:
 **** 📂vol.1 Inner Demons :P2025_02:
 ***** READY [#D] 1.1 Self-Help :bilibili:
-      :PROPERTIES:
-      :tardis.guide: 3.96
-      :thetimescales: 6.1
-      :END:
+:PROPERTIES:
+:tardis.guide: 3.96
+:thetimescales: 6.1
+:END:
 
  【【神秘博士广播剧】Call Me Master-101 Self-help 自救-哔哩哔哩】 https://b23.tv/BV18wLUzgEhL
 
 ***** [#F] 1.2 The Clockwork Swan
 ***** [#E] 1.3 The Good Life
 **** 📂vol.2 Monsters :P2025_09:
-***** 2.1 The Craft of Corruption
-***** 2.2 The Ideal Quarry
-***** 2.3 Reformation
+***** [#C] 2.1 The Craft of Corruption
+:PROPERTIES:
+:thetimescales: 7.6
+:tardis.guide: 3.60
+:END:
+
+***** [#C] 2.2 The Ideal Quarry
+:PROPERTIES:
+:thetimescales: 7.7
+:tardis.guide: 3.91
+:END:
+
+***** [#A] 2.3 Reformation
+:PROPERTIES:
+:thetimescales: 8.5
+:tardis.guide: 4.35
+:END:
+
 ** Unbound Master
 *** HALF [#B] Unbound #2: Sympathy for the Devil :bilibili:🎧:
 

@@ -258,7 +258,11 @@ Kevin在很早以前就离开了Powell小区。他不想被困在那。但多年
 
 但Rose的身边多了一名神秘的男人。这个博士将让Kevin看到一个他未曾幻想过的世界。不幸的是，还有一些古老的邪恶在小区里潜伏。或许Kevin终究还是会被困在这...
 
-***** READY 4.2 The Last Days of the Powell Estate :P2025_10:bilibili:
+***** READY [#C] 4.2 The Last Days of the Powell Estate   :P2025_10:bilibili:
+:PROPERTIES:
+:thetimescales: 7.6
+:tardis.guidw: 4.18
+:END:
 
 【【神秘博士广播剧熟肉】The Ninth Doctor Adventures 402 The Last Days of the Powell Estate-哔哩哔哩】 https://b23.tv/BV1R8xZzMEvG
 
@@ -266,7 +270,11 @@ https://www.bigfinish.com/releases/v/doctor-who-the-ninth-doctor-adventures-the-
 
 南伦敦，2036年。博士和Rose与一位都市探险家联合，调查传说中的"手指先生"，一名出没于这座城市废弃角落的隐形杀手。如果你感觉到有一只手搭在你的肩上，千万不要回头...
 
-***** READY 4.3 Dare You :P2025_12:
+***** READY [#C] 4.3 Dare You                                      :P2025_12:
+:PROPERTIES:
+:thetimescales: 7.4
+:tardis.guidw: 4.00
+:END:
 
 【【神秘博士广播剧熟肉】The Ninth Doctor Adventures 403 Dare You 赌你不敢-哔哩哔哩】 https://b23.tv/BV1nprBBjEZ7
 
@@ -290,24 +298,8 @@ https://www.bigfinish.com/releases/v/doctor-who-the-ninth-doctor-adventures-clou
 ***** 4.6 Thirteen O'Clock :P2026_06:
 ***** 4.7 Dark Tides :P2026_08:
 ***** 4.8 False Friends :Autons:P2026_10:
-*** 9DC :P2017:
-**** [#D] 1.1 The Bleeding Heart
-:PROPERTIES:
-:rating:   7.0
-:END:
-
-**** HALF [#D] 1.3. The Other Side :Rose:Adam:DW2023_05_doctor:
-SCHEDULED: <2023-05-13 Sat>
-:PROPERTIES:
-:rating:   7.2
-:END:
-
-**** HALF [#C] 1.4 Retail Therapy :Rose:Jackie:DW2022_11_doctor:
-SCHEDULED: <2022-11-29 Tue>
-:PROPERTIES:
-:rating:   7.8
-:END:
-
+***** 4.9 The Rag Man :P2026_12:
+**** The Wash :Susan:P2026_12:
 *** ST (audiobooks) :🗣:
 **** READY [#C] DotD#9. Night of the Whisper :plot_yes:1CD:bilibili:
 :PROPERTIES:
@@ -602,6 +594,7 @@ http://tardis.wikia.com/wiki/The_Crimson_Hand_(graphic_novel)
 ***** Onomatopoeia (DWM413) :Majenta:
 ***** Ghosts of the Northern Line (DWM414-415) :Majenta:
 ***** The Crimson Hand (DWM416-420) :Majenta:
+**** Bizarre Bazaar (DWM634-635) :P2026:
 ** audio :🎧:
 *** 10DA :10DA:
 **** 10DA vol.1 :P2016:Donna:scripted:
@@ -1236,7 +1229,11 @@ https://www.bigfinish.com/releases/v/doctor-who-the-eleventh-doctor-chronicles-v
 ***** [#A] 6.4 Victory of the Doctor
 *** with Eleanor
 **** 📂11DA series 1 The First Question :P2026_03:
-***** READY 1.1 The Final Cut :bilibili:
+***** READY [#B] 1.1 The Final Cut :bilibili:
+:PROPERTIES:
+:tardis.guide: 3.93
+:thetimescales: 8.3
+:END:
 
 【【神秘博士广播剧熟肉】The First Question 101 The Final Cut 最终剪辑-哔哩哔哩】 https://b23.tv/BV1SMQ4BpEYk
 
@@ -1979,7 +1976,11 @@ SCHEDULED: <2026-10-24 Sat>
 
 【【神秘博士广播剧熟肉】The Thirteenth Doctor Adventures 102 The Return of the Doctor 博士的回归-哔哩哔哩】 https://b23.tv/BV1wjpzzsE5k
 
-**** READY 1.3 Lionesses in Winter :P2025_11:bilibili:
+**** READY [#E] 1.3 Lionesses in Winter                   :P2025_11:bilibili:
+:PROPERTIES:
+:thetimescales: 6.1
+:tardis.guide: 3.46
+:END:
 
 【【神秘博士广播剧熟肉】The Thirteenth Doctor Adventures 103 Lionesses in Winter 冬日雌狮-哔哩哔哩】 https://b23.tv/BV1NQUfBYE2b
 
@@ -2013,7 +2014,15 @@ https://www.bigfinish.com/releases/v/doctor-who-the-thirteenth-doctor-adventures
 
 【【第十三任神秘博士广播剧】The Greatest Train Robbery最伟大的火车劫案-哔哩哔哩】 https://b23.tv/BV1Sda26AEYW
 
-*** READY ST14.X The Wednesday That Wasn't :P2025_12:scripted:bilibili:
+**** READY 1.9 Armageddon Dawn :P2026_11:bilibili:
+
+【【第十三任神秘博士广播剧】109 Armageddon Dawn末日黎明-哔哩哔哩】 https://b23.tv/BV17xyazDEfr
+
+*** READY [#D] ST14.X The Wednesday That Wasn't  :P2025_12:scripted:bilibili:
+:PROPERTIES:
+:thetimescales: 6.6
+:tardis.guide: 3.69
+:END:
 
 【【神秘博士广播剧熟肉】短期旅行：不存在的星期三-哔哩哔哩】 https://b23.tv/BV1WjffBXEfR
 

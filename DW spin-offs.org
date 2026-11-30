@@ -2443,16 +2443,54 @@ https://www.bilibili.com/video/BV1QT41147a8
      :thetimescales: 7.7
      :END:
 
-*** TBR vol.9 The Dalek Eternity :P2025_12:
-**** 9.1 The Lonely Bomb
-**** 9.2 Satrap
-**** 9.3 The Winner's Tale
-**** 9.4 Oversoul
-**** 9.5 Quisling
-**** 9.6 We Don't Talk About Mavic Chen
-**** 9.7 Vizier
-**** 9.8 Emperor
-** Treasury :P2018:🗣:plot_yes:
+*** 📂vol.9 The Dalek Eternity                                       :P2025_12:
+**** [#C] 9.1 The Lonely Bomb
+:PROPERTIES:
+:tardis.guide: 3.73
+:END:
+
+**** [#C] 9.2 Satrap
+:PROPERTIES:
+:tardis.guide: 3.97
+:END:
+
+**** [#D] 9.3 The Winner's Tale
+:PROPERTIES:
+:thetimescales: 7.0
+:tardis.guide: 3.52
+:END:
+
+**** [#A] 9.4 Oversoul
+:PROPERTIES:
+:thetimescales: 9.0
+:tardis.guide: 4.39
+:END:
+
+**** [#C] 9.5 Quisling
+:PROPERTIES:
+:thetimescales: 7.3
+:tardis.guide: 3.83
+:END:
+
+**** [#B] 9.6 We Don't Talk About Mavic Chen
+:PROPERTIES:
+:thetimescales: 8.0
+:tardis.guide: 4.09
+:END:
+
+**** [#C] 9.7 Vizier
+:PROPERTIES:
+:thetimescales: 7.5
+:tardis.guide: 3.65
+:END:
+
+**** [#C] 9.8 Emperor
+:PROPERTIES:
+:thetimescales: 7.5
+:tardis.guide: 3.71
+:END:
+
+** 📂Treasury :P2018:🗣:plot_yes:
 *** [#B] The Evacuation of Bernice Summerfield Considered as a Short Film by Terry Gilliam
 *** [#A] And Then Again :7th_Dr:
 *** [#C] Misplaced Spring
@@ -3092,13 +3130,31 @@ UNIT的黎明，外星人已开始入侵，而Eddie Wise远未做好准备
 如有错漏敬请指出！其实是我校ai听写/翻译 但是也烤了一个多礼拜TT
 
 ** UNIT 7: Revisitations :P2018:
-*** [#C] 7.1/7.2 - Hosts of the Wirrn
+*** TODO [#C] 7.1 - Hosts of the Wirrn (part 1) :dw2026_q4b_spinoffs:
+    SCHEDULED: <2026-12-06 Sun>
     :PROPERTIES:
-    :rating:   7.6
+    :thetimescales: 7.8
+    :tardis.guide: 3.57
     :END:
 
-*** [#A] 7.3 - Breach of Trust                  (8.6)
-*** [#D] 7.4 - Open the Box                     (7.3)
+*** [#C] 7.2 - Hosts of the Wirrn (part 2)
+    :PROPERTIES:
+    :thetimescales: 7.8
+    :tardis.guide: 3.57
+    :END:
+
+*** [#A] 7.3 - Breach of Trust
+    :PROPERTIES:
+    :thetimescales: 8.6
+    :tardis.guide: 4.21
+    :END:
+
+*** [#D] 7.4 - Open the Box
+    :PROPERTIES:
+    :thetimescales: 7.5
+    :tardis.guide: 3.45
+    :END:
+
 ** UNIT 8: Incursions :P2019:
 *** [#C] 8.1 - This Sleep of Death              (7.5)
 *** [#E] 8.2 - Tempest                          (6.6)
@@ -3410,6 +3466,7 @@ http://www.drwhoguide.com/kaldor03.htm
      :thetimescales: 6.7
      :END:
 
+*** The Misplaced World :P2026_12:
 * Counter-Measures :ICMG:🎧:
 ** CM series 1 :P2012:plot_yes:
 *** HALF [#D] 1.1 - Threshold :plot_yes:DW2022_07_spinoffs:
