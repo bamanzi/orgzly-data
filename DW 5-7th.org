@@ -1344,7 +1344,9 @@ animation:
 - 中字 https://b23.tv/BV1vBYkeXENH
 
 **** 📂2021. The Eleven :P2021_09:The_Eleven:Constance:1CD:
-***** [#D] 1. One for All
+***** HALF [#D] 1. One for All :dw2026_q4b_doctor:
+SCHEDULED: <2026-12-26 Sat>
+
 ***** [#B] 2. The Murder of Oliver Akkron
 ***** [#B] 3. Elevation
 **** 📂2024A. The Quin Dilemma :P2024_03:
@@ -1491,7 +1493,7 @@ https://tardis.fandom.com/wiki/Seventh_Doctor_audio_stories
 
 animation: https://m.youtube.com/watch?v=X1bsGF0BlGU
 
-***** [#C] 180. 1963: The Assassination Games :Ace:ICMG:Allison:Gilmore:
+***** TODO [#C] 180. 1963: The Assassination Games :Ace:ICMG:Allison:Gilmore:dw2027_q1a_doctor:
 :PROPERTIES:
 :rating:   7.9
 :END:

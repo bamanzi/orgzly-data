@@ -865,12 +865,14 @@ https://b23.tv/BV1iz4y1s7He
 
 **** 📂Stranded
 ***** Stranded vol.1
-****** READY [#C] 1.1. Lost Property :The_Curator:bilibili:
+****** HALF [#C] 1.1. Lost Property :The_Curator:bilibili:plot_yes:dw2026_q4b_doctor:
+SCHEDULED: <2026-11-28 Sat>
 
 【【神秘博士广播剧汉化】Stranded 101 Lost Property-哔哩哔哩】 
 https://b23.tv/BV1fR4y1M7Qz
 
-****** READY [#A] 1.2. Wild Animals :bilibili:
+****** DONE [#A] 1.2. Wild Animals :bilibili:dw2026_q4b_doctor:
+CLOSED: [2026-12-06 Sun 14:15] SCHEDULED: <2026-12-05 Sat>
 
 【【神秘博士广播剧汉化】Stranded 102 Wild Animals-哔哩哔哩】 
 https://b23.tv/BV1sb4y1n729
@@ -1337,7 +1339,7 @@ CLOSED: [2026-09-23 Wed 21:56] SCHEDULED: <2026-09-27 Sun>
 :tardis.guide: 3.80
 :END:
 
-**** [#A] 10.3 The Sublime Porte :Bilis_Manger:
+**** TODO [#A] 10.3 The Sublime Porte :Bilis_Manger:dw2027_q1a_spinoffs:
 **** [#A] 10.4 Alone
 *** /📂The War Master series 4: Anti-Genesis/ :Master_war:scripted:🎧:
 **** DONE [#B] 4.1 From the Flames :has_plot:D2021_10_master:bilibili:
@@ -1946,7 +1948,8 @@ SCHEDULED: <2025-10-11 Sat>
 :END:
 
 *** 📂WDB vol.5 Comrades-in-Arms :Case:P2023_05:🎧:
-**** [#D] 5.1 A Mother's Love
+**** HALF [#D] 5.1 A Mother's Love :dw2026_q4b_doctor:
+SCHEDULED: <2026-12-26 Sat>
 :PROPERTIES:
 :thetimescales: 7.1
 :tardis.guide: 3.62

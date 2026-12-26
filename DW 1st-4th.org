@@ -258,7 +258,7 @@ https://tardis.wiki/wiki/The_Unwinding_World_(audio_story)#Plot
 
 ***** [#E] CC13.2 - Daybreak
 ***** [#B] CC15.1 The Temple of Light :P2025_04:
-**** READY [#C] ST2.1 - 1963 :Ian:Barbara:Vicki:bilibili:
+**** READY [#C] ST2.1 - 1963 :Ian:Barbara:Vicki:bilibili:dw2027_q1a_doctor:
 
 【【神秘博士广播剧熟肉】短途旅行：1963-哔哩哔哩】 https://b23.tv/BV1EDdhYvE7c
 
@@ -1014,7 +1014,9 @@ https://tardis.wiki/wiki/The_Second_Doctor:_Volume_Three
 :END:
 
 *** TV Soundtracks
-**** LTV3.4 The Highlanders :Polly:Ben:Jamie:
+**** HALF LTV3.4 The Highlanders :Polly:Ben:Jamie:dw2026_q4b_doctor:
+SCHEDULED: <2026-11-21 Sat>
+
 **** 3QTR LTV4.4 The Abominable Snowmen :Jamie:Victoria:DW2023_04_doctor:
 CLOSED: [2023-04-28 Fri 16:11] SCHEDULED: <2023-04-08 Sat>
 
@@ -2026,15 +2028,17 @@ CLOSED: <2021-05-27 Thu 21:05>
 
 【【神秘博士广播剧熟肉】四任博士冒险201 阿姨事件 Auntie Matter-哔哩哔哩】 https://b23.tv/BV1bAjpzqEE5
 
-***** CANCEL [#E] 2.2 The Sands of Life / 2.3 War Against the Laan
+***** CANCEL [#E] 2.2 The Sands of Life / 2.3 War Against the Laan :K9_2:
 ***** 3QTR [#B] 2.4 The Justice of Jalxar :Jago:Litefoot:D2022_01_doctor:
 CLOSED: [2022-01-18 Tue 15:32] SCHEDULED: <2022-01-30 Sun>
 :PROPERTIES:
 :rating:   8.1
 :END:
 
-***** [#C] 2.5 - Phantoms of the Deep (7.5)
-***** [#D] 2.6 - The Dalek Contract / 2.7 The Final Phase (7.0)
+***** HALF [#C] 2.5 - Phantoms of the Deep :K9_2:dw2026_q4b_doctor:
+SCHEDULED: <2026-12-05 Sat>
+
+***** [#D] 2.6 - The Dalek Contract / 2.7 The Final Phase :K9_2:
 **** 3QTR [#B] STR3.4 The Warren Legacy :P2015:DW2023_04_doctor:
 CLOSED: <2023-04-22 Sat 21:12> SCHEDULED: <2023-04-12 Wed 08:15>
 :PROPERTIES:
@@ -2134,7 +2138,7 @@ https://b23.tv/BV1cG4y1e7DZ
 【【神秘博士广播剧熟肉】The Lost Stories 602 The Doomsday Contract (Part 3&4) 末日合同-哔哩哔哩】 
 https://b23.tv/BV1UB4y1675o
 
-***** READY [#B] NA03 - The Romance of Crime :Romana_2:P2015:2CD:scripted:bilibili:
+***** READY [#B] NA03 - The Romance of Crime :Romana_2:K9_2:P2015:2CD:scripted:bilibili:dw2027_q1a_doctor:
 :PROPERTIES:
 :rating:   8.0
 :END:

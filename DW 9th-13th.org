@@ -1201,7 +1201,7 @@ https://www.bigfinish.com/releases/v/doctor-who-the-eleventh-doctor-chronicles-v
 
 但总有些事不该在约会时发生。一场不可能的重逢打乱了局面。怪物在街头潜行。你的情侣终将死去...
 
-***** READY [#A] 5.3 Sins of the Flesh :Cybermen:bilibili:dw2026_q4a_doctor:
+***** HALF [#A] 5.3 Sins of the Flesh :Cybermen:bilibili:dw2026_q4a_doctor:
 SCHEDULED: <2026-11-14 Sat>
 :PROPERTIES:
 :thetimescales: 9.1
@@ -1988,7 +1988,11 @@ https://www.bigfinish.com/releases/v/doctor-who-the-thirteenth-doctor-adventures
 
 英格兰，1183年，亨利二世的宫廷。博士和Yaz闯入了一场不太正常的皇家圣诞家庭宴会，与Henry分居两地的妻子Eleanor回来和家人共度圣诞。博士和Yaz发现他们中间有一个冒牌货，但这个人究竟是谁？他又有什么阴谋？
 
-**** READY 1.4 Ride or Die :P2026_01:
+**** READY [#D] 1.4 Ride or Die :P2026_01:dw2027_q1a_doctor:
+:PROPERTIES:
+:thetimescales: 7.2
+:tardis.guide: 3.81
+:END:
 
 【【神秘博士广播剧熟肉】The Thirteenth Doctor Adventures 104 Ride or Die 生死与共-哔哩哔哩】 https://b23.tv/BV158F7zdEbq
 

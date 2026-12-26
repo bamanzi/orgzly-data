@@ -2059,7 +2059,7 @@ https://b23.tv/BV1LF411j7D5
 *** HALF [#D] CDNM 3.1 The House that Hoxx Built :3rd_Dr:Sarah:
 *** 3QTR [#A] 5DA22.2 The Auton Infinity (p5-p6) :5th_Dr:Tegan:Turlough:Brigadier:Master_tremas:Autons:3CD:P2022_09:plot_yes:
 *** HALF [#A] NA6 Damaged Goods :7th_Dr:Roz:Chris:bilibili:
-*** HALF 9DA4.1 Snare :9th_Dr:Rose:P2025_08:bilibili:
+*** HALF [#C] 9DA4.1 Snare :9th_Dr:Rose:P2025_08:bilibili:
 *** READY [#A] 11DC5.3 Sins of the Flesh :Cybermen:bilibili:
 *** HALF [#D] 13DA1.2. The Return of the Doctor :P2025_09:bilibili:
 ** dw2026-q4a-spinoffs
@@ -2068,28 +2068,90 @@ https://b23.tv/BV1LF411j7D5
 *** 3QTR [#B] Halloween 2. Party Favours :UNIT_new:
 *** 3QTR [#A] JL10.X Jago & Litefoot & Strax - The Haunting (part 2)
 *** 3QTR [#A] DoRS11.4. The Isle on the Shore :River:
-*** Origin Stories #11 - Tempered :Master_early:Master_missy:🗣:📄:
-*** FIXME [#B] ROB4.1 - Closed Loop :Toos:Poul:
+*** DONE Origin Stories #11 - Tempered :Master_early:Master_missy:🗣:📄:
+*** HALF [#B] ROB4.1 - Closed Loop :Toos:Poul:
+** dw2026-q4b-doctor
+*** HALF LTV3.4 The Highlanders :2nd_Dr:Polly:Ben:Jamie:
+*** HALF [#C] 4DA2.5 - Phantoms of the Deep :4th_Dr:Romana_1:
+*** HALF [#D] 6DA21.1 One for All                          :6th_Dr:Constance:
+*** HALF [#C] 8DSTR1.1. Lost Property :8th_Dr:Liv:Helen:The_Curator:bilibili:
+*** DONE [#A] 8DSTR1.2. Wild Animals              :8th_Dr:Liv:Helen:bilibili:
+*** HALF [#D] FDA1.1 Fast Times :Fugitive_Dr:bilibili:
+** dw2026-q4b-spinoffs
+*** DONE [#A] TW1 2.3 - 9 to 5                                 :Yvonne:Ianto:
+*** 3QTR [#B] TW79. Poppet                                    :Rhys:P2024_01:
+*** HALF [#C] UNIT7.1 - Hosts of the Wirrn
+*** HALF [#B] BSNA 5.3 Dead and Breakfast :Benny:Unbound_Dr:
+*** 3QTR [#C] CY1.3 - Living History :Churchill:
+*** DONE [#C] GTW1.4 Desperate Measures :Rassilon:🎧:bilibili:dw2026_q4b_spinoffs:
+    CLOSED: [2026-12-16 Wed 08:13] SCHEDULED: <2026-12-20 Sun>
+
+*** HALF [#D] ZYC1.1 1901: The Unknown Mirror                        :Zygons:
+* DW2027 :S2027:
+** dw27q1a-doctor
+*** [#C] CC7.7 The Flames of Cadiz :1st_Dr:Ian:Susan:plot_yes:2CD:
+*** READY [#B] NA03 - The Romance of Crime :Romana_2:P2015:2CD:scripted:bilibili:
+*** FIXME [#C] MR180 - 1963: The Assassination Games :7th_Dr:Ace:ICMG:Allison:Gilmore:
+*** READY [#C] O&F5. The Martian Invasion of Planetoid 50 :Missy:TPG:bilibili:10th_Dr:P2023_09:
+*** READY [#D] 13DA1.4 Ride or Die :P2026_01:13th_Dr:
     :PROPERTIES:
-    :rating:   8.2
+    :thetimescales: 7.2
+    :tardis.guide: 3.81
     :END:
 
-** dw2026-q4b-doctor
-*** LTV3.4 The Highlanders :2nd_Dr:Polly:Ben:Jamie:
-*** [#C] CDNM4.1 Invasion of the Body Stealers :4th_Dr:Sarah:
-*** [#D] 6DA21.1 One for All :6th_Dr:Constance:
-*** READY [#C] 8DSTR1.1. Lost Property :8th_Dr:Liv:Helen:The_Curator:bilibili:
-*** READY [#A] 8DSTR1.2. Wild Animals :8th_Dr:Liv:Helen:bilibili:
-*** READY [#C] O&F5. The Martian Invasion of Planetoid 50 :bilibili:10th_Dr:P2023_09:
-*** READY [#D] FDA1.1 Fast Times :bilibili:
-*** [#D] WDB5.1 A Mother's Love :War_Dr:
-** dw2026-q4b-spinoffs
-*** [#A] TW1 2.3 - 9 to 5 :Yvonne:Ianto:
-*** [#B] TW79. Poppet :Rhys:P2024_01:
-*** [#C] UTNS7.1/7.2 - Hosts of the Wirrn
+【【神秘博士广播剧熟肉】The Thirteenth Doctor Adventures 104 Ride or Die 生死与共-哔哩哔哩】 https://b23.tv/BV158F7zdEbq
+
+https://www.bigfinish.com/releases/v/doctor-who-the-thirteenth-doctor-adventures-ride-or-die-3129
+
+博士和Yaz收到了一组时空坐标，在每个时空都会有人离奇失踪—为什么会这样？线索将她们引向一个战火纷飞的世界，被征入伍的人类正在与恐怖的报丧女妖相互厮杀。
+
+博士能否在失去她最好的朋友前，阻止这一切？
+
+** dw27q1a-spinoffs
+*** [#C] TW80 - Sabotage :Colchester:Ace:P2024_02:
+*** [#C] UNIT7.2 - Hosts of the Wirrn
+*** [#C] JL11.1 - Jago and Son
+*** [#D] Peladon2 - The Poison of Peladon :River:
+*** [#A] WM10.3 - The Sublime Porte :Master_War:Bilis_Manger:
+*** READY [#C] GTW2.1 -  Havoc :bilibili:dw2027_q1a_spinoffs:
+** dw27q1b-doctor
+*** START [#C] CC12.2 Dumb Waiter :2nd_Dr:Jamie:Leela:D2021_09_extra:plot_yes:
+*** [#C] MR127 Castle of Fear :5th_Dr:Nyssa:Rutans:
+*** [#C] SvsR #1. The Battle of Giant's Causeway :8th_Dr:P2024_01:Charley:Crizz:
+*** READY [#B] 11DA1.1 The Final Cut :bilibili:
+*** [#C] WDB5.2 Berserker :War_Dr:Case:
+    :PROPERTIES:
+    :thetimescales: 7.8
+    :tardis.guide: 3.78
+    :END:
+
+** dw27q1b-spinoffs
+*** FIXME [#B] TW85. Art Decadence :The_Mara:P2024_07:
+    :PROPERTIES:
+    :thetimescales: 8.6
+    :tardis.guide: 3.83
+    :END:
+
+*** [#D] UBNW2.1 The Frequency
+*** FIXME [#C] BS6.2 The Kingdom of the Blind :Benny:
 *** [#C] PGT4.1 I Married a Zygon
-*** TODO BSNA 5.3 Dead and Breakfast :Benny:Unbound_Dr:
-*** READY [#E] EoM3.2 - Fairies at the Bottom of the Garden :Amy:Master_missy:bilibili:
+*** [#C] TLV: Master Thief :Master_nemesis:
+** dw27q1c-doctor
+*** [#A] 3DA2024B. The Quintessence (part1-4) :Jo:3CD:P2024_10:
+*** [#C] MR073. Thicker Than Water :6th_Dr:Mel:
+*** READY [#B] 9DA3.4.1 Swipe Right :9th_Dr:River:bilibili:
+*** READY [#C] BBC21. The Cuckoo :12th_Dr:P2023_12:BBC:bilibili:
+*** READY [#C] Fug1.2 The Legend of Baba Yaga :bilibili:Fugitive_Dr:
+    :PROPERTIES:
+    :thetimescales: 7.1
+    :tardis.guide: 4.02
+    :END:
+
+ 【【神秘博士广播剧熟肉】Most Wanted 102 The Legend of Baba Yaga 芭芭·雅加的传说-哔哩哔哩】https://b23.tv/BV1VLNaeDEBz
+
+** dw27q1c-spinoffs
+*** BLOCK [#C] CM4.3 Rise and Shine
+
 * FIXME pending
 ** special
 *** [#B] Jack 2.1 Piece of Mind :Jack:6th_Dr:
@@ -2101,17 +2163,18 @@ https://b23.tv/BV1LF411j7D5
 ***** [#B] LS2.1b The Fragile Yellow Arc of Fragrance :1st_Dr:Susan:Ian:Barbara:plot_yes:½CD:
 ***** [#B] 1DA4.2 Last of the Romanovs :1st_Dr:Susan:Ian:Barbara:
 ***** READY [#B] ST1.1 Rise and Fall :bilibili:1st_Dr:Susan:Ian:Barbara:
+***** [#C] CC7.7 The Flames of Cadiz          :1st_Dr:Ian:Susan:plot_yes:2CD:
 **** READY [#C] CC15.2 Stardust and Ashes :Susan:bilibili:
 **** READY [#D] DotD01. Hunters of Earth :1st_Dr:Susan:bilibili:
-**** READY [#C] ST2.1 - 1963 :Ian:Barbara:Vicki:bilibili:
 **** Steven
 ***** READY [#C] CC2.1 - Mother Russia :Steven:Dodo:
 ***** START [#B] CC8.10 The War to End All Wars :D2022_02_doctor:Steven:
 ***** [#C] EA7.2 The Secrets of Det-Sun :1st_Dr:Steven:Dodo:
+**** [#D] CC13.4 - The Crumbling Magician :1st_Dr:Ben:Polly:
 *** 3rd
 **** FIXME [#A] ST9.6 The Same Face :3rd_Dr:Jo:Master_nemesis:
 **** [#B] CC8.4 - Ghost in the Machine :Jo:D2022_03_doctor:plot_yes:
-**** [#D] 3DA2024A. Revolution in Space :P2024_02:3CD:plot_yes:
+**** [#D] 3DA2024A. Revolution in Space :3rd_Dr:Sarah:P2024_02:3CD:plot_yes:
 *** 5th
 **** Nyssa only
 ***** MR142c. Doing Time + 142d Special Features :5th_Dr:Nyssa:
@@ -2126,13 +2189,6 @@ https://b23.tv/BV1LF411j7D5
 **** misc
 ***** MR20 Loups-Garoux :5th_Dr:Turlough:
 ***** READY [#B] ST7.11. The Ingenious Gentleman Adric of Alzarius :Adric:Nyssa:Tegan:1CD:bilibili:
-
-【【熟肉】短途陆行7.11: The Ingenious Gentleman Adric of Alzarious 唐吉阿德-哔哩哔哩】 https://b23.tv/BV1c8b263EUw
-
-拉库拉的Keeyoht爵士和他忠实的扈从Adric正在执行一项任务。一项伟大而崇高的任务，旨在阻止那个最卑鄙的巫师——博士——夺取这片土地上最伟大的宝藏。一路上，他们将与巨人（或者可能是风车）战斗，激励冒险者们，营救一位公主，并最终直面所有怪物中最可怕的那一个——巨龙。
-
-只不过Adric知道，世界上根本没有龙这种东西……
-
 ***** READY [#E] 117. The Judgement of Isskar :Zara:Abby:Ice_Warriors:bilibili:
 ***** READY [#D] 118. The Destroyer of Delights :Zara:Abby:bilibili:
 ***** READY [#F] 119. The Chaos Pool :Zara:Abby:bilibili:
@@ -2141,10 +2197,6 @@ https://b23.tv/BV1LF411j7D5
 ***** [#C] MR165. The Burning Prince (no companion) :5th_Dr:
 ***** MR266A. Ghost Station (no companion)
 **** [#D] MR095b. Urban Myths :5th_Dr:Peri:
-     :PROPERTIES:
-     :rating:   7.4
-     :END:
-
 *** 7th
 **** Mel
 ***** Mel [#D] MR046 Filp-flop :7th_Dr:Mel:
@@ -2201,9 +2253,8 @@ https://b23.tv/BV1LF411j7D5
 **** Leela
 ***** [#C] CDNM3.2 The Tivolian Who Knew Too Much :4th_Dr:Leela:
 ***** READY [#E] 1.4 Energy of the Daleks :Leela:bilibili:
-***** READY 14.6 Conspiracy of Silence :Leela:Silents:P2025_09:bilibili:
+***** READY [#C] 14.6 Conspiracy of Silence :Leela:Silents:P2025_09:bilibili:
 **** misc
-***** [#C] 4DA2.5 Pantoms of the Deep :4th_Dr:Romana_1:
 ***** [#C] CDNM4.1 Invasion of the Body Stealers :4th_Dr:Sarah:
 ***** READY 4DA13.5 Metamorphosis :4th_Dr:Harry:Naomi:Master_decayed:bilibili:
 ***** READY [#D] O&F1. Past Lives :P2023_05:4th_Dr:Sarah:Osgood:Monk:bilibili:
@@ -2255,17 +2306,7 @@ https://b23.tv/BV1LF411j7D5
 **** Time War
 ***** READY [#A] 3.4 The War Valeyard :Bliss:
 ***** [#D] 8DTW6.1 Nowhere, Never
-      :PROPERTIES:
-      :thetimescales: 6.8
-      :tardis.guide: 3.83
-      :END:
-
 ***** [#C] 8DTW6.2 The Road Untravelled
-      :PROPERTIES:
-      :thetimescales: 7.4
-      :tardis.guide: 3.89
-      :END:
-
 **** misc
 ***** [#A] BBC #14. The Code of Flesh (James MacFarlane)
 ***** READY [#C] BR08. An Earthly Child :Susan:Alex:P2009:bilibili:
@@ -2276,50 +2317,37 @@ https://b23.tv/BV1LF411j7D5
 **** READY Empire of the Sun :fan_made:
 *** 12th
 ** spinoffs
-*** Torchwood
+*** Torchwood (1.5)
 **** Jack
 ***** [#B] Jack2.1 Piece of Mind :Jack:6th_Dr:
 **** Andy
 ***** TW Soho #3 The Unbegotten :Norton:Andy:Lizbeth:P2022_10:plot_yes:
 **** Ianto
 **** FIXME [#A] Jack3.1 Crush :Jack:Jackie:
-     :PROPERTIES:
-     :rating:   8.2
-     :END:
-
 **** HALF [#A] TW16. torchwood_cascade_CDRIP.tor :Tosh:
 **** FIXME [#D] TW65. Death in Venice :Colchester:Ace:
 **** FIXME [#B] TW5.6 A Kill to a View :Bilis_Manger:
-*** Benny
-**** [#A] BSST.2 And Then Again :Benny:7th_Dr:
-*** River
-**** [#C] DoRS6.4 The Talents of Grel :River:Jago:
-**** [#C] DoRS8.2 A Brave New World :River:10th_Dr:
+**** [#B] TW74. Sigil :Bilis_Manger:P2023_08:
+*** CM ½
 *** UNIT
+*** Benny/River
+**** [#A] BSST.2 And Then Again :Benny:7th_Dr:
+**** River
+***** [#C] DoRS6.4 The Talents of Grel :River:Jago:
+***** [#C] DoRS8.2 A Brave New World :River:10th_Dr:
+*** J&L/PG
 *** Master
 **** READY [#D] MAS3.3 Hellbound :bilibili:
+**** READY [#E] EoM3.2 - Fairies at the Bottom of the Garden :Amy:Master_missy:bilibili:
 **** READY [#C] WM8.4 The Master of Dorian Gray :bilibili:
 
 【【广播剧汉化】 你也有今天啊 The War Master 战争法师 804 The Master of Dorian Gray-哔哩哔哩】 
 https://b23.tv/BV1ju411x7qo
 
-**** READY [#D] SPY1.1 Self-Help :bilibili:
-     :PROPERTIES:
-     :tardis.guide: 3.96
-     :thetimescales: 6.1
-     :END:
-
- 【【神秘博士广播剧】Call Me Master-101 Self-help 自救-哔哩哔哩】 https://b23.tv/BV18wLUzgEhL
-
+*** Gallifrey
 *** misc
 **** [#B] FP2.3 Body Politic :P2008:Sutekh:Justine:Eliza:
 **** [#C] Rory2.3 The Last King of Camelot
-     :PROPERTIES:
-     :thetimescales: 7.9
-     :tardis.guide: 3.71
-     :END:
-
-**** FIXME [#C] CY1.3 - Living History :Churchill:
 **** 📂The Robots vol.4
 **** 📂Rose Tyler: The Dimension Cannon vol.3
 ** pending
@@ -2327,71 +2355,13 @@ https://b23.tv/BV1ju411x7qo
 *** [#C] CC7.7 The Flames of Cadiz :1st_Dr:Ian:Susan:plot_yes:2CD:
 *** FIXME [#D] CC5.10 - The Sentinels of the New Dawn :3rd_Dr:Liz:
 *** FIXME [#B] DWUN2 Sympathy from the Devil :Unbound_Dr:Master_unbound:bilibili:
-** q1a-doctor
-*** [#D] CC13.4 - The Crumbling Magician :1st_Dr:Ben:Polly:
-*** [#A] 3DA2024B. The Quintessence (part1-4) :Jo:3CD:P2024_10:
-    :PROPERTIES:
-    :thetimescales: 8.5
-    :tardis.guide: 4.41
-    :END:
-
-*** [#C] MR127 Castle of Fear :5th_Dr:Nyssa:Rutans:
-*** FIXME [#C] MR180 - 1963: The Assassination Games :7th_Dr:Ace:ICMG:Allison:Gilmore:
-    :PROPERTIES:
-    :rating:   7.9
-    :END:
-
-*** READY [#B] 9DA3.4.1 Swipe Right :9th_Dr:River:bilibili:
-*** READY [#B] 11DA1.1 The Final Cut :bilibili:
-** q1a-spinoffs
-*** [#B] TW74. Sigil :Bilis_Manger:P2023_08:
-*** [#C] TW80. Sabotage :Colchester:Ace:P2024_02:
-    :PROPERTIES:
-    :tardis.guide: 3.51
-    :thetimescales: 7.6
-    :END:
-
-*** [#D] UBNW2.1 The Frequency
-*** [#C] JL11.1 - Jago and Son
-*** [#D] Peladon2. The Poison of Peladon :River:
-*** [#C] TLV: Master Thief :Master_nemesis:
-    :PROPERTIES:
-    :rating:   7.6
-    :END:
-
-*** [#C] GALL1. Damned if You Do :Narvin:
-** q1b-doctor
-*** START [#C] CC12.2 Dumb Waiter :2nd_Dr:Jamie:Leela:D2021_09_extra:plot_yes:
-*** READY [#B] NA03 - The Romance of Crime :Romana_2:P2015:2CD:scripted:bilibili:
-    :PROPERTIES:
-    :rating:   8.0
-    :END:
-
-*** [#C] MR073. Thicker Than Water :6th_Dr:Mel:
-    :PROPERTIES:
-    :rating:   7.9
-    :END:
-
-*** [#C] SvsR #1. The Battle of Giant's Causeway :8th_Dr:P2024_01:Charley:Crizz:
+** q2a
 *** [#B] ST11.5 Fear of Flying :10th_Dr:P2022_02:
-*** READY [#C] BBC21. The Cuckoo :12th_Dr:P2023_12:BBC:bilibili:
-    :PROPERTIES:
-    :tardis.guide: 3.88
-    :END:
-
+*** [#C] GALL1. Damned if You Do :Narvin:
+** q2b
+*** READY [#B] 11DA1.1 The Final Cut :bilibili:
 *** [#C] WDB5.2 Berserker
-    :PROPERTIES:
-    :thetimescales: 7.8
-    :tardis.guide: 3.78
-    :END:
-
-** q1b-spinoffs
-*** BLOCK [#C] CM4.3 Rise and Shine
-*** FIXME [#C] BS6.2 The Kingdom of the Blind :Benny:
-** [#A] 3DA2024B. The Quintessence (part5-6) :Jo:3CD:P2024_10:
-   :PROPERTIES:
-   :thetimescales: 8.5
-   :tardis.guide: 4.41
-   :END:
-
-** 12DA1.1 The Second Death :P2026_07:12th_Dr:
+*** READY [#B] GTW2.3 Collateral :bilibili:
+** q2c
+*** [#A] 3DA2024B. The Quintessence (part5-6) :Jo:3CD:P2024_10:
+*** 12DA1.1 The Second Death :P2026_07:12th_Dr:

@@ -199,7 +199,7 @@ https://www.bigfinish.com/releases/v/doctor-who-time-lord-victorious-echoes-of-e
 *** 3QTR [#B] 1. The Ordeal of Peladon :King_Peladon:Alpha_Centauri:14th_Dr:DW2024_Q3c_spinoffs:
 CLOSED: [2024-11-01 Fri 08:38] SCHEDULED: <2024-09-08 Sun>
 
-*** [#D] 2. The Poison of Peladon :River:Alpha_Centauri:
+*** TODO [#D] 2. The Poison of Peladon :River:Alpha_Centauri:dw2027_q1a_spinoffs:
 *** CANCEL [#E] 3. The Death of Peladon :6th_Dr:Mel:Alpha_Centauri:
 *** [#A] 4. The Truth of Peladon :8th_Dr:
 ** 📂Once and Future
@@ -236,7 +236,8 @@ https://www.bigfinish.com/releases/v/doctor-who-once-and-future-two-s-company-27
 
 与此同时，有一名叛逃的时间领主欺骗了Harry Sullivan，让他在博士的旅行开始前帮助他阻止他们——所有人的生命都危在旦夕。
 
-*** READY [#C] 5. The Martian Invasion of Planetoid 50 :bilibili:10th_Dr:P2023_09:
+*** HALF [#C] 5. The Martian Invasion of Planetoid 50 :1st_Dr:10th_Dr:Missy:TPG:bilibili:P2023_09:dw2026_q4b_doctor:
+SCHEDULED: <2026-12-19 Sat>
 
 【【神秘博士六十周年纪念特辑】Once and Future 05 The Martian Invasion of Planetoid 50-哔哩哔哩】
 https://b23.tv/BV1Mp4y1P75j
@@ -519,7 +520,7 @@ https://www.bilibili.com/video/BV1QT41147a8
 ** Fugitive Doctor :Fugitive_Dr:
 *** audio :🎧:
 **** 📂vol.1 Most Wanted :P2025_01:
-***** READY [#D] 1.1 Fast Times :plot_yes:bilibili:dw2026_q4b_doctor:
+***** HALF [#D] 1.1 Fast Times :plot_yes:bilibili:dw2026_q4b_doctor:
 SCHEDULED: <2026-12-05 Sat>
 :PROPERTIES:
 :thetimescales: 7.2
@@ -788,8 +789,8 @@ https://tardis.wiki/wiki/The_Master%27s_early_life
 
 Twelve Angels Weeping #4
 
-*** TODO Tempered :Master_early:Master_missy:🗣:📄:dw2026_q4a_spinoffs:
-    SCHEDULED: <2026-11-01 Sun>
+*** DONE Tempered :Master_early:Master_missy:🗣:📄:dw2026_q4a_spinoffs:
+CLOSED: [2026-11-20 Fri 20:12] SCHEDULED: <2026-11-15 Sun>
 
 Origin Stories #11
 

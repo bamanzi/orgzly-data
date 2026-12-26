@@ -594,19 +594,20 @@ Christmas Eve. Dr Gideon Parr is summoned to an asylum to check on a patient. 
       :thetimescales: 6.3
       :END:
 
-***** [#B] 79. Poppet :Rhys:P2024_01:
+***** 3QTR [#B] 79. Poppet :Rhys:P2024_01:dw2026_q4b_spinoffs:
+      CLOSED: [2026-12-11 Fri 08:22] SCHEDULED: <2026-12-13 Sun>
       :PROPERTIES:
       :tardis.guide: 3.99
       :thetimescales: 7.9
       :END:
 
-***** [#C] 80. Sabotage :Colchester:Ace:P2024_02:
+***** READY [#C] 80. Sabotage   :Colchester:Ace:P2024_02:dw2027_q1a_spinoffs:
       :PROPERTIES:
       :tardis.guide: 3.51
       :thetimescales: 7.6
       :END:
 
-***** [#C] 80X. Another Postcard from Mr Colchester
+***** [#C] 80X. Another Postcard from Mr Colchester :P2024_02:
       :PROPERTIES:
       :thetimescales: 7.8
       :tardis.guide: 3.74
@@ -832,7 +833,7 @@ The Church of the Outsiders believe that mankind is about to evolve, to rea
       :END:
 
 ***** START [#D] 5.5 Love Rat
-***** HALF [#A] 5.6 A Kill to a View :Bilis_Manger:plot_yes:dw2026_q4b_spinoffs:
+***** HALF [#A] 5.6 A Kill to a View :Bilis_Manger:plot_yes:
       :PROPERTIES:
       :rating:   8.6
       :END:
@@ -1060,9 +1061,11 @@ https://breezewiki.com/tardis/wiki/Ianto_Jones#Life_in_London
 
 Blind Summit was a company run by Pascal Babich. They developed Excellium from information from the Brett Archive with the intention of creating super-soldiers. They were thwarted in their plans by Yvonne Hartman and Ianto Jones. (AUDIO: Blind Summit) They later formed Temporary Solutions, which again was stopped by Torchwood London. (AUDIO: 9 to 5)
 
-***** [#A] 2.3 - 9 to 5
+***** DONE [#B] 2.3 - 9 to 5 :plot_cast:dw2026_q4b_spinoffs:
+      CLOSED: <2026-12-24 Thu 08:01> SCHEDULED: <2026-11-22 Sun>
       :PROPERTIES:
-      :rating:   8.6
+      :thetimescales: 8.5
+      :tardis.guide: 4.1
       :END:
 
 **** 📂TW1 vol.3: Latter Days :P2019:
@@ -1684,7 +1687,7 @@ https://breezewiki.com/tardis/wiki/Friend_of_the_Family_(audio_story)#Plot
     :END:
 
 ** J&L series 11 :P2016:
-*** [#C] 11.1 - Jago and Son (7.6)
+*** [#C] 11.1 - Jago and Son (7.6) :dw2027_q1a_spinoffs:
 *** [#D] 11.2 - Maurice (7.2)
 *** [#C] 11.3 - The Woman in White (8.1)
     :PROPERTIES:
@@ -2351,9 +2354,11 @@ https://www.bilibili.com/video/BV1QT41147a8
      :tardis.guide: 3.49
      :END:
 
-**** TODO [#B] 5.3 Dead and Breakfast
+**** HALF [#B] 5.3 Dead and Breakfast :dw2026_q4b_spinoffs:
+     SCHEDULED: <2026-11-29 Sun>
      :PROPERTIES:
-     :rating:   8.2
+     :thetimescales: 7.9
+     :tardis.guide: 3.91
      :END:
 
 **** [#B] 5.4 Burrowed Time
@@ -2888,7 +2893,9 @@ rating 8.7/8.3
 *** Zygon: When Being You Just Isn't Enough :P2008:📺:
 ** Zygon Century (Big Finish)
 *** 📂vol.1 Infiltration :P2025_01:scripted:
-**** [#D] 1.1 1901: The Unknown Mirror
+**** HALF [#D] 1.1 1901: The Unknown Mirror :dw2026_q4b_spinoffs:
+     SCHEDULED: <2026-12-27 Sun>
+
 **** [#C] 1.2 1935: The Miracle of Pendour Cove
 **** [#D] 1.3 1957: Double Agent :2nd_Dr:Season6B:
 *** 📂vol.2 Transformation :P2026_04:
@@ -3130,14 +3137,14 @@ UNIT的黎明，外星人已开始入侵，而Eddie Wise远未做好准备
 如有错漏敬请指出！其实是我校ai听写/翻译 但是也烤了一个多礼拜TT
 
 ** UNIT 7: Revisitations :P2018:
-*** TODO [#C] 7.1 - Hosts of the Wirrn (part 1) :dw2026_q4b_spinoffs:
+*** HALF [#C] 7.1 - Hosts of the Wirrn (part 1) :dw2026_q4b_spinoffs:
     SCHEDULED: <2026-12-06 Sun>
     :PROPERTIES:
     :thetimescales: 7.8
     :tardis.guide: 3.57
     :END:
 
-*** [#C] 7.2 - Hosts of the Wirrn (part 2)
+*** [#C] 7.2 - Hosts of the Wirrn (part 2) :dw2027_q1a_spinoffs:
     :PROPERTIES:
     :thetimescales: 7.8
     :tardis.guide: 3.57
@@ -3303,7 +3310,7 @@ http://www.drwhoguide.com/kaldor03.htm
      :END:
 
 *** The Robots vol.4 :P2021_06:
-**** [#B] 4.1 - Closed Loop :Toos:Poul:dw2026_q4a_spinoffs:
+**** HALF [#B] 4.1 - Closed Loop :Toos:Poul:dw2026_q4a_spinoffs:
      SCHEDULED: <2026-11-15 Sun>
      :PROPERTIES:
      :rating:   8.2
@@ -3448,7 +3455,7 @@ http://www.drwhoguide.com/kaldor03.htm
      :END:
 
 *** 📂PG: Trespassers 4 - Last Stand :P2025_03:
-**** [#C] 4.1 I Married a Zygon
+**** [#C] 4.1 I Married a Zygon :dw2027_q1b_spinoffs:
      :PROPERTIES:
      :tardis.guide: 3.97
      :thetimescales: 6.3
@@ -3899,7 +3906,8 @@ Rani起初并不相信，但当一位老朋友警告她不要插手时，她感�
 **** HALF [#D] 1.2 - Hounded   (7.2) :DW2023_06_spinoffs:
      SCHEDULED: <2023-06-18 Sun>
 
-**** TODO [#C] 1.3 - Living History              (7.9) :Daleks:11th_Dr:plot_yes:
+**** 3QTR [#C] 1.3 - Living History :Daleks:11th_Dr:plot_yes:dw2026_q4b_spinoffs:
+     CLOSED: [2026-12-12 Sat 08:47] SCHEDULED: <2026-12-13 Sun>
 
 4 out of 20 (20.0%) raters say this story requires a previous story.
 
